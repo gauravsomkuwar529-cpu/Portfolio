@@ -1,0 +1,99 @@
+.navContents {
+    color: white;
+    font-size: 2.2vh;
+    display: flex;
+    gap: 18%;
+    align-items: center;
+    padding-left: 45%;
+    padding-top: 2%;
+    
+}
+
+.mainContent { 
+    margin-left: 8%;
+}
+
+#gaurav {
+    color: white; 
+    font-size: 2.8vw; 
+    font-weight: bolder;
+}
+
+.main {
+    margin-top: 3%;
+    display: flex;
+    align-items: flex-start;
+    
+}
+
+.profileImg {
+    height: 15vw;
+    border-radius: 50%;
+    margin-left: 15vw;
+}
+
+.proContact {
+    justify-content: center;
+    align-items: center;
+    width: 7.5vw;
+    height: 2.5vw;
+    margin-right: 4.5%;
+    border-radius: 2.5vw;
+    border:none;
+    font-size: medium;
+    transition: 0.4s;
+   
+}
+
+.skills {
+    margin-top: 4%;
+    color: white; 
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+}
+
+.line {
+    width: 25%;
+    height: 1px;
+    background-color: white;
+}
+
+.skillsContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+    margin: 2% 8%;
+}
+
+.skillsContent {
+    border-radius: 15px;
+    height: 10vw;
+    background-color: rgb(22, 0, 58);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.skillsImg {
+    width: 3vw;
+}
+
+.proContact:hover {
+    box-shadow: 0 0 10px rgb(118, 118, 253);
+    border: 2px solid rgb(118, 118, 253);
+    background-color: rgb(118, 118, 253);
+    transform: scale(1,1);
+    
+}
+#Home {
+    transition: 0.4s;
+}
+#Home:hover{
+    color: rgb(118, 118, 253);
+    transform: translateY(-5px);
+}
+
+

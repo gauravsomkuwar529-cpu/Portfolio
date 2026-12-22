@@ -1,0 +1,74 @@
+  <div class="nav-bar">
+    <div class="navContents">
+      <p id="Home"  style="cursor: pointer;" (click)="selectedSection = 'home'">Home</p>
+      <p id="Education" style="cursor: pointer;" (click)="selectedSection = 'education'">Education</p>
+      <p id="Projects">Projects</p>
+      <p id="Contact">Contact</p>
+    </div>
+  </div>
+  <div class="main">
+    <div class="mainContent">
+  <p style="color:white; font-size: 3.5vh;">Hello, I'm</p>
+  <p id="gaurav">Gaurav Somkuwar</p>
+  <p style="color: white; font-size: 2.2vh;">Aspiring Software Development Engineer (SDE)</p>
+  <br> <br> <p style="color: white; font-size: 2.2vh;">I build websites and web application using the modern web technologies</p>
+  <br> <button class="proContact">Projects</button>
+  <button class="proContact">Contact</button>
+    </div>
+      <div class="image">
+      <img class="profileImg" src="cat.jpg" alt="cat">
+      </div>
+  </div>
+
+ @if (selectedSection === 'home') {
+  <div class="skills">
+    <div class="line"></div>
+    <h1>My skills</h1>
+    <div class="line"></div>
+  </div>
+  <br><div class="skillsContainer">
+    <div class="skillsContent">
+      <img class="skillsImg" src="angular-icon.svg">
+      <br><h3 style="color: white;">Angular</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="typescript.svg">
+      <br><h3 style="color: white;">TypeScript</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="java.svg">
+      <br><h3 style="color: white;">JAVA</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="mysql.svg">
+      <br><h3 style="color: white;">MySQL</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="c.svg">
+      <br><h3 style="color: white;">C Programming</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="cplusplus.svg">
+      <br><h3 style="color: white;">C++</h3>
+    </div>
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="html5.svg">
+      <br><h3 style="color: white;">HTML</h3>
+    </div> 
+
+    <div class="skillsContent">
+      <img class="skillsImg" src="css.svg">
+      <br><h3 style="color: white;">CSS</h3>
+    </div>
+  </div>
+ }
+
+@if (selectedSection === 'education') {
+<app-education></app-education>
+}
